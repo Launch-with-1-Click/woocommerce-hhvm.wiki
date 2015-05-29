@@ -1,4 +1,4 @@
-# WooCommerce on HHVM powered by AMIMOTO
+# WooCommerce on HHVM <br />powered by AMIMOTO
 
 ## What's installed
 
